@@ -1,0 +1,29 @@
+# Build outputs
+gs_seq
+gs_parallel
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.ptx
+*.cubin
+*.fatbin
+build/
+
+# Profiler output
+*.nvprof
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+*.bak
+* copy.*
